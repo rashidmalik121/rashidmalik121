@@ -63,7 +63,7 @@ A course project (AIRE475, team of 3): a Raspberry Pi 4 car that follows a taped
 
 - **How it works:** HSV V-channel adaptive thresholding inside a region of interest finds the lane. A PD steering loop drives the differential-drive motors through an L298N. YOLOv8n, exported to ONNX and run with OpenCV DNN at 320 px on every third frame, detects people and vehicles and triggers a stop.
 - **Measured in the report:** about 5 cm lateral deviation on a 20 cm lane (requirement ±10 cm), an average stopping distance of about 15 cm (requirement ≥ 10 cm), over 90 % correct obstacle decisions, at about 0.3 m/s. Total build cost was about AED 600.
-- **My contribution:** I co-led the project and worked on the hardware build and the code with the whole team. I owned PID tuning and the safety and reliability work.
+- **My contribution:** I co-led the project with the other two members. Together with the team I worked on the system design, hardware assembly and core code implementation (shared tasks in the project plan). I personally owned PID steering tuning and the safety and reliability work.
 
 <img src="assets/projects/lane-assist-evidence.jpg" width="100%" alt="Three photos. LA-1: the robot car with Raspberry Pi 4 and L298N motor driver. LA-2: the car following a taped lane during a test run. LA-3: the onboard camera's view of the lane.">
 
@@ -88,7 +88,7 @@ A course project (EEN365, team of 3). The team modelled a nonlinear single-tank 
 A team hackathon project (GatewayHacks 2026). CareLoop turns a clinician's discharge document into a structured care timeline and lets the patient ask questions about it.
 The Copilot answers only from the patient's own records and refuses to give medical judgement.
 
-- **My contribution (from the commit history):** the patient Copilot backend. Deterministic grounding over a closed set of intents picks whitelisted evidence. An LLM synthesis step sees only that evidence. A validation step requires citation IDs and rejects unsafe medical claims. I also wrote 5 test files with 63 tests (written by me; I haven't re-run them here) and most of the React front end: the timeline, the Copilot page and the accessibility styling.
+- **My contribution (from the commit history, pushed from my second account [RashidMalik456](https://github.com/RashidMalik456)):** the patient Copilot backend. Deterministic grounding over a closed set of intents picks whitelisted evidence. An LLM synthesis step sees only that evidence. A validation step requires citation IDs and rejects unsafe medical claims. I also wrote 5 test files with 63 tests (written by me; I haven't re-run them here) and most of the React front end: the timeline, the Copilot page and the accessibility styling.
 - **Teammate's contribution:** project scaffolding, the document-extraction pipeline, the documents, check-ins and episodes APIs, the schemas and the product spec.
 
 [Repository](https://github.com/mustufah101-cmyk/CareLoop)
@@ -98,7 +98,7 @@ The Copilot answers only from the patient's own records and refuses to give medi
 ### Also built
 
 - **05 · Threat detection (CEN454, Group 21).** A YOLO-based knife and weapon detector. I annotated and verified about 653 knife images, reviewed label quality and tested the final model. The team trained the model. A known failure mode is screwdrivers being classified as knives. [Demo video](https://youtu.be/4KIayDuz2OQ)
-- **CaseGuard (UGREEN Hackathon 2026, team of 3).** Concept and first-round submission.
+- **CaseGuard (UGREEN Hackathon 2026, team of 3).** An AI Skill concept for UGREEN's AI NAS. It gathers the documents for an immigration case, extracts the key information and flags missing or incomplete evidence before submission. It is meant as a readiness check, not legal advice. We submitted a proposal and an initial Skill package in the first round. The team was not selected for the next stage.
 - **GreenBytes / Duroob (Tatweer Hackathon 2026, team).**
 - **Earlier coursework.** An 8-bit CPU in VHDL, an AI signature-authentication pen, and a smart-parking system with licence-plate recognition.
 
@@ -127,11 +127,11 @@ It found that 48 % of studies ran on the client side, that 71 % involved compute
 
 ## Competitions & hackathons
 
-I have taken part in each of these; none of them lists a placement.
+These are participation entries. I'm not claiming any award, placement or finalist selection.
 
 - **Engineering challenge:** SatForge UAE 2026, with Helios Shield
 - **Research competition:** URIC 2026, with the WebGPU systematic review
-- **Hackathons:** GatewayHacks 2026 (CareLoop) · UGREEN Hackathon 2026 (CaseGuard) · Tatweer Hackathon 2026 (GreenBytes / Duroob)
+- **Hackathons:** GatewayHacks 2026 (CareLoop) · UGREEN Hackathon 2026 (CaseGuard, first-round submission, not selected for the next stage) · Tatweer Hackathon 2026 (GreenBytes / Duroob)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
