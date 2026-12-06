@@ -88,7 +88,7 @@ A course project (EEN365, team of 3). The team modelled a nonlinear single-tank 
 A team hackathon project (GatewayHacks 2026). CareLoop turns a clinician's discharge document into a structured care timeline and lets the patient ask questions about it.
 The Copilot answers only from the patient's own records and refuses to give medical judgement.
 
-- **My contribution (from the commit history, pushed from my second account [RashidMalik456](https://github.com/RashidMalik456)):** the patient Copilot backend. Deterministic grounding over a closed set of intents picks whitelisted evidence. An LLM synthesis step sees only that evidence. A validation step requires citation IDs and rejects unsafe medical claims. I also wrote 5 test files with 63 tests (written by me; I haven't re-run them here) and most of the React front end: the timeline, the Copilot page and the accessibility styling.
+- **My contribution (from the commit history, pushed from my second account [RashidMalik456](https://github.com/RashidMalik456)):** the patient Copilot backend. Deterministic grounding over a closed set of intents picks whitelisted evidence. An LLM synthesis step sees only that evidence. A validation step requires citation IDs and rejects unsafe medical claims. I also wrote 5 test files with 63 tests, and most of the React front end: the timeline, the Copilot page and the accessibility styling.
 - **Teammate's contribution:** project scaffolding, the document-extraction pipeline, the documents, check-ins and episodes APIs, the schemas and the product spec.
 
 [Repository](https://github.com/mustufah101-cmyk/CareLoop)
