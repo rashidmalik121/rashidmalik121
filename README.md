@@ -116,6 +116,11 @@ The Copilot answers only from the patient's own records and refuses to give medi
 
 **Certifications:** OpenCV Bootcamp (100 %), VLM Bootcamp (96 %) and Python for Beginners (100 %), all from OpenCV University, Dec 2025 · Cisco CCNA: Introduction to Networks, Dec 2025
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit-link.svg">
+  <img src="assets/orbit-link.gif" width="100%" alt="Animation: a small satellite circles Earth on an inclined orbit and sends cyan signal pulses down to a ground station while it is in view.">
+</picture>
+
 ## Education & research
 
 **Abu Dhabi University:** BSc Computer Engineering, AI concentration. Expected graduation 2027.
