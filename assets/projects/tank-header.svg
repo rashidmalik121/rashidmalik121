@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="190" viewBox="0 0 1280 190" role="img" aria-labelledby="t d">
+  <title id="t">Single-Tank Level Control — State-space modelling, PID design and anti-windup in MATLAB/Simulink</title>
+  <desc id="d">Project header 03, CONTROL SYSTEMS. Single-Tank Level Control: State-space modelling, PID design and anti-windup in MATLAB/Simulink. EEN365 · 2026 · Team of 3 · MATLAB · Simulink</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A13"/><stop offset="1" stop-color="#0B1426"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1280" height="190" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+  <rect width="1280" height="190" fill="url(#bg)"/>
+  
+  <g><circle cx="1256.7" cy="157.1" r="1.0" fill="#DCE8FF" opacity="0.77"/>
+    <circle cx="1170.6" cy="147.8" r="1.0" fill="#DCE8FF" opacity="0.33"/>
+    <circle cx="1267.0" cy="174.3" r="1.0" fill="#DCE8FF" opacity="0.45"/>
+    <circle cx="1046.4" cy="23.4" r="0.7" fill="#DCE8FF" opacity="0.45"/>
+    <circle cx="1253.0" cy="124.0" r="1.0" fill="#DCE8FF" opacity="0.61"/></g>
+  <rect x="0" y="0" width="5" height="190" fill="#5CC8E8" opacity="0.85"/>
+  <text x="64" y="48" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="3" fill="#5CC8E8">03  ·  CONTROL SYSTEMS</text>
+  <text x="62" y="92" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#E6EDF7">Single-Tank Level Control</text>
+  <text x="64" y="124" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#93A6C2">State-space modelling, PID design and anti-windup in MATLAB/Simulink</text>
+  <rect x="64" y="140" width="149" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="139" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">EEN365 · 2026</text><rect x="225.20000000000002" y="140" width="108" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="279" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">Team of 3</text><rect x="344.8" y="140" width="76" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="383" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">MATLAB</text><rect x="433.20000000000005" y="140" width="97" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="482" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">Simulink</text>
+  <g opacity="0.95"><g transform="translate(1148 96)" stroke="#5CC8E8" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-30 -40 L-30 40 L30 40 L30 -40"/><path d="M-30 6 Q-15 0 0 6 T30 6" stroke="#4F7DF3"/>
+      <path d="M-30 6 L30 6" stroke="#4F7DF3" stroke-opacity="0.25"/><path d="M30 30 L52 30"/><path d="M-52 -30 L-30 -30"/>
+      <path d="M-44 -48 L-44 14" stroke="#E8B04B" stroke-dasharray="3 3"/><circle cx="-44" cy="-30" r="5" stroke="#E8B04B"/></g></g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="189" rx="16" fill="none" stroke="#1E2B40"/>
+</svg>

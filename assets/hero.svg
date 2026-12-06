@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Muhammad Rashid Mehmood — Computer Engineering, Space Systems, Embedded AI</title>
+  <desc id="d">Dark space-themed banner with a planet, thin orbital lines and a small satellite. Text: Engineering portfolio 2026; Muhammad Rashid Mehmood; Computer Engineering, Space Systems, Embedded AI; Abu Dhabi University, BSc Computer Engineering (AI), 2027.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A13"/><stop offset="1" stop-color="#0B1426"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1280" height="320" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  
+  <!-- faint instrument grid -->
+  <g stroke="#1E2B40" stroke-width="1" opacity="0.55">
+    <line x1="640" y1="0" x2="640" y2="320" stroke-dasharray="2 6"/>
+    <line x1="0" y1="274" x2="1280" y2="274" stroke-dasharray="2 6"/>
+  </g>
+  <g fill="#5B6E8C" opacity="0.7">
+    <rect x="40" y="270" width="1" height="4"/><rect x="80" y="270" width="1" height="4"/><rect x="120" y="270" width="1" height="4"/><rect x="160" y="270" width="1" height="8"/><rect x="200" y="270" width="1" height="4"/><rect x="240" y="270" width="1" height="4"/><rect x="280" y="270" width="1" height="4"/><rect x="320" y="270" width="1" height="8"/><rect x="360" y="270" width="1" height="4"/><rect x="400" y="270" width="1" height="4"/><rect x="440" y="270" width="1" height="4"/><rect x="480" y="270" width="1" height="8"/><rect x="520" y="270" width="1" height="4"/><rect x="560" y="270" width="1" height="4"/><rect x="600" y="270" width="1" height="4"/><rect x="640" y="270" width="1" height="8"/><rect x="680" y="270" width="1" height="4"/><rect x="720" y="270" width="1" height="4"/><rect x="760" y="270" width="1" height="4"/><rect x="800" y="270" width="1" height="8"/><rect x="840" y="270" width="1" height="4"/><rect x="880" y="270" width="1" height="4"/><rect x="920" y="270" width="1" height="4"/><rect x="960" y="270" width="1" height="8"/><rect x="1000" y="270" width="1" height="4"/><rect x="1040" y="270" width="1" height="4"/><rect x="1080" y="270" width="1" height="4"/><rect x="1120" y="270" width="1" height="8"/><rect x="1160" y="270" width="1" height="4"/><rect x="1200" y="270" width="1" height="4"/><rect x="1240" y="270" width="1" height="4"/>
+  </g>
+  <g>
+    <circle cx="417.3" cy="53.9" r="1.3" fill="#DCE8FF" opacity="0.28"/>
+    <circle cx="1046.1" cy="36.6" r="1.0" fill="#DCE8FF" opacity="0.28"/>
+    <circle cx="649.4" cy="19.4" r="1.0" fill="#DCE8FF" opacity="0.48"/>
+    <circle cx="1205.6" cy="199.7" r="1.0" fill="#DCE8FF" opacity="0.77"/>
+    <circle cx="737.5" cy="128.6" r="0.7" fill="#DCE8FF" opacity="0.28"/>
+    <circle cx="1093.1" cy="96.0" r="0.7" fill="#DCE8FF" opacity="0.55"/>
+    <circle cx="729.6" cy="178.3" r="1.3" fill="#DCE8FF" opacity="0.35"/>
+    <circle cx="743.1" cy="202.2" r="0.8" fill="#DCE8FF" opacity="0.3"/>
+    <circle cx="908.1" cy="179.6" r="1.0" fill="#DCE8FF" opacity="0.36"/>
+    <circle cx="868.0" cy="138.0" r="0.8" fill="#DCE8FF" opacity="0.51"/>
+    <circle cx="1175.2" cy="117.9" r="0.7" fill="#DCE8FF" opacity="0.69"/>
+    <circle cx="891.5" cy="82.2" r="1.0" fill="#DCE8FF" opacity="0.42"/>
+    <circle cx="633.8" cy="112.4" r="1.0" fill="#DCE8FF" opacity="0.41"/>
+    <circle cx="1246.9" cy="43.9" r="1.0" fill="#DCE8FF" opacity="0.34"/>
+    <circle cx="440.4" cy="291.7" r="1.0" fill="#DCE8FF" opacity="0.27"/>
+    <circle cx="852.6" cy="240.4" r="1.0" fill="#DCE8FF" opacity="0.68"/>
+    <circle cx="1042.4" cy="111.4" r="0.8" fill="#DCE8FF" opacity="0.58"/>
+    <circle cx="741.0" cy="146.7" r="0.6" fill="#DCE8FF" opacity="0.77"/>
+    <circle cx="607.3" cy="209.9" r="0.6" fill="#DCE8FF" opacity="0.65"/>
+    <circle cx="869.1" cy="143.5" r="1.3" fill="#DCE8FF" opacity="0.46"/>
+    <circle cx="853.2" cy="14.9" r="1.0" fill="#DCE8FF" opacity="0.45"/>
+    <circle cx="780.2" cy="158.1" r="0.7" fill="#DCE8FF" opacity="0.67"/>
+    <circle cx="502.2" cy="272.9" r="0.6" fill="#DCE8FF" opacity="0.34"/>
+    <circle cx="703.5" cy="222.7" r="0.8" fill="#DCE8FF" opacity="0.63"/>
+    <circle cx="112.9" cy="54.0" r="1.3" fill="#DCE8FF" opacity="0.38"/>
+    <circle cx="621.0" cy="187.1" r="0.8" fill="#DCE8FF" opacity="0.41"/>
+    <circle cx="778.8" cy="104.9" r="0.7" fill="#DCE8FF" opacity="0.63"/>
+    <circle cx="659.6" cy="195.7" r="1.3" fill="#DCE8FF" opacity="0.66"/>
+    <circle cx="585.2" cy="272.8" r="1.3" fill="#DCE8FF" opacity="0.69"/>
+    <circle cx="86.7" cy="28.5" r="0.7" fill="#DCE8FF" opacity="0.49"/>
+    <circle cx="686.3" cy="296.5" r="1.0" fill="#DCE8FF" opacity="0.26"/>
+    <circle cx="1113.2" cy="194.7" r="0.7" fill="#DCE8FF" opacity="0.6"/>
+    <circle cx="1215.7" cy="191.1" r="1.0" fill="#DCE8FF" opacity="0.32"/>
+    <circle cx="1081.1" cy="309.9" r="1.0" fill="#DCE8FF" opacity="0.51"/>
+    <circle cx="402.2" cy="51.8" r="1.3" fill="#DCE8FF" opacity="0.44"/>
+    <circle cx="212.1" cy="15.0" r="1.0" fill="#DCE8FF" opacity="0.45"/>
+    <circle cx="880.2" cy="285.9" r="1.0" fill="#DCE8FF" opacity="0.41"/>
+    <circle cx="820.6" cy="35.7" r="0.8" fill="#DCE8FF" opacity="0.54"/>
+    <circle cx="1156.0" cy="116.1" r="0.7" fill="#DCE8FF" opacity="0.54"/>
+    <circle cx="992.7" cy="108.2" r="0.7" fill="#DCE8FF" opacity="0.59"/>
+    <circle cx="1004.5" cy="238.5" r="0.7" fill="#DCE8FF" opacity="0.69"/>
+    <circle cx="1042.4" cy="232.9" r="0.7" fill="#DCE8FF" opacity="0.36"/>
+    <circle cx="630.9" cy="230.2" r="0.6" fill="#DCE8FF" opacity="0.68"/>
+    <circle cx="604.9" cy="66.9" r="1.0" fill="#DCE8FF" opacity="0.78"/>
+    <circle cx="573.3" cy="292.9" r="0.8" fill="#DCE8FF" opacity="0.78"/>
+    <circle cx="294.7" cy="67.8" r="0.7" fill="#DCE8FF" opacity="0.52"/>
+    <circle cx="1253.4" cy="193.5" r="0.6" fill="#DCE8FF" opacity="0.51"/>
+    <circle cx="833.4" cy="251.1" r="0.6" fill="#DCE8FF" opacity="0.71"/>
+    <circle cx="907.3" cy="68.6" r="0.7" fill="#DCE8FF" opacity="0.49"/>
+    <circle cx="811.7" cy="34.4" r="1.3" fill="#DCE8FF" opacity="0.47"/>
+    <circle cx="515.4" cy="295.8" r="1.3" fill="#DCE8FF" opacity="0.34"/>
+    <circle cx="1263.3" cy="16.4" r="1.0" fill="#DCE8FF" opacity="0.75"/>
+    <circle cx="1027.4" cy="52.4" r="1.0" fill="#DCE8FF" opacity="0.79"/>
+    <circle cx="838.8" cy="114.5" r="1.0" fill="#DCE8FF" opacity="0.55"/>
+    <circle cx="926.1" cy="39.2" r="1.3" fill="#DCE8FF" opacity="0.76"/>
+    <circle cx="556.3" cy="273.0" r="0.7" fill="#DCE8FF" opacity="0.27"/>
+    <circle cx="973.3" cy="107.1" r="1.0" fill="#DCE8FF" opacity="0.48"/>
+    <circle cx="173.7" cy="284.6" r="0.8" fill="#DCE8FF" opacity="0.74"/>
+    <circle cx="845.4" cy="255.8" r="1.0" fill="#DCE8FF" opacity="0.48"/>
+    <circle cx="1168.0" cy="160.5" r="1.0" fill="#DCE8FF" opacity="0.33"/>
+    <circle cx="653.3" cy="273.3" r="0.7" fill="#DCE8FF" opacity="0.58"/>
+    <circle cx="988.9" cy="53.5" r="0.7" fill="#DCE8FF" opacity="0.51"/>
+    <circle cx="924.6" cy="177.2" r="0.8" fill="#DCE8FF" opacity="0.63"/>
+    <circle cx="678.8" cy="154.7" r="0.6" fill="#DCE8FF" opacity="0.74"/>
+    <circle cx="79.8" cy="66.2" r="0.6" fill="#DCE8FF" opacity="0.67"/>
+    <circle cx="649.8" cy="178.8" r="0.6" fill="#DCE8FF" opacity="0.49"/>
+    <circle cx="782.2" cy="161.7" r="1.0" fill="#DCE8FF" opacity="0.36"/>
+    <circle cx="1028.5" cy="162.4" r="0.7" fill="#DCE8FF" opacity="0.63"/>
+    <circle cx="1115.9" cy="294.4" r="0.8" fill="#DCE8FF" opacity="0.76"/>
+    <circle cx="1136.4" cy="69.6" r="1.0" fill="#DCE8FF" opacity="0.33"/>
+    <circle cx="998.9" cy="280.7" r="0.7" fill="#DCE8FF" opacity="0.77"/>
+    <circle cx="821.3" cy="119.3" r="0.8" fill="#DCE8FF" opacity="0.74"/>
+    <circle cx="1231.0" cy="74.8" r="0.6" fill="#DCE8FF" opacity="0.47"/>
+    <circle cx="623.9" cy="308.9" r="0.7" fill="#DCE8FF" opacity="0.34"/>
+  </g>
+  <!-- planet limb + orbits -->
+  <defs>
+    <radialGradient id="planet" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#16315A"/><stop offset="0.65" stop-color="#0C1B33"/><stop offset="1" stop-color="#070D1A"/>
+    </radialGradient>
+  </defs>
+  <circle cx="1010" cy="205" r="92" fill="url(#planet)"/>
+  <circle cx="1010" cy="205" r="92" fill="none" stroke="#5CC8E8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g fill="none" transform="rotate(-14 1010 205)">
+    <ellipse cx="1010" cy="205" rx="230" ry="62" stroke="#5CC8E8" stroke-opacity="0.55" stroke-width="1.1"/>
+    <ellipse cx="1010" cy="205" rx="300" ry="96" stroke="#4F7DF3" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 7"/>
+    <ellipse cx="1010" cy="205" rx="150" ry="150" stroke="#8B7CF6" stroke-opacity="0.18" stroke-width="1"/>
+  </g>
+  <!-- satellite on the inner orbit -->
+  <g transform="rotate(-14 1010 205)">
+    <g transform="translate(814 173)">
+      <rect x="-5" y="-5" width="10" height="10" fill="#E8B04B" rx="1.5"/>
+      <rect x="-19" y="-2" width="11" height="4" fill="#E8B04B" opacity="0.65"/>
+      <rect x="8" y="-2" width="11" height="4" fill="#E8B04B" opacity="0.65"/>
+    </g>
+  </g>
+  <circle cx="1235" cy="153" r="2.4" fill="#5CC8E8"/>
+  <!-- typography -->
+  <text x="64" y="96" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="3.2" fill="#5CC8E8">ENGINEERING PORTFOLIO · 2026</text>
+  <text x="62" y="160" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="48" font-weight="600" fill="#E6EDF7">Muhammad Rashid Mehmood</text>
+  <text x="64" y="204" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#93A6C2">Computer Engineering  ·  Space Systems  ·  Embedded AI</text>
+  <text x="64" y="252" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="1.5" fill="#5B6E8C">ABU DHABI UNIVERSITY — BSc COMPUTER ENGINEERING (AI) — 2027</text>
+  <text x="1240" y="302" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#5B6E8C">24.45°N  54.38°E</text>
+
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="none" stroke="#1E2B40"/>
+</svg>

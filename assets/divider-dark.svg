@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 1280 24" role="img" aria-label="section divider">
+  <line x1="0" y1="12" x2="600" y2="12" stroke="#5CC8E8" stroke-opacity="0.3"/>
+  <line x1="680" y1="12" x2="1280" y2="12" stroke="#5CC8E8" stroke-opacity="0.3"/>
+  <ellipse cx="640" cy="12" rx="26" ry="7" fill="none" stroke="#5CC8E8" stroke-opacity="0.5"/>
+  <circle cx="640" cy="12" r="3" fill="#5CC8E8" fill-opacity="0.8"/>
+  <circle cx="662" cy="9" r="1.6" fill="#5CC8E8"/>
+</svg>

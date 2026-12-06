@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="190" viewBox="0 0 1280 190" role="img" aria-labelledby="t d">
+  <title id="t">CareLoop — Evidence-grounded patient copilot across a care episode</title>
+  <desc id="d">Project header 04, AI SOFTWARE / ACCESSIBILITY. CareLoop: Evidence-grounded patient copilot across a care episode. GatewayHacks 2026 · Team · React · FastAPI · Gemini</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A13"/><stop offset="1" stop-color="#0B1426"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1280" height="190" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+  <rect width="1280" height="190" fill="url(#bg)"/>
+  
+  <g><circle cx="1192.0" cy="47.7" r="0.6" fill="#DCE8FF" opacity="0.61"/>
+    <circle cx="1126.8" cy="132.2" r="1.0" fill="#DCE8FF" opacity="0.31"/>
+    <circle cx="1140.5" cy="139.5" r="1.0" fill="#DCE8FF" opacity="0.69"/>
+    <circle cx="1031.9" cy="55.2" r="1.0" fill="#DCE8FF" opacity="0.36"/>
+    <circle cx="1100.6" cy="11.9" r="0.6" fill="#DCE8FF" opacity="0.42"/></g>
+  <rect x="0" y="0" width="5" height="190" fill="#5CC8E8" opacity="0.85"/>
+  <text x="64" y="48" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="3" fill="#5CC8E8">04  ·  AI SOFTWARE / ACCESSIBILITY</text>
+  <text x="62" y="92" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#E6EDF7">CareLoop</text>
+  <text x="64" y="124" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#93A6C2">Evidence-grounded patient copilot across a care episode</text>
+  <rect x="64" y="140" width="191" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="159" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">GatewayHacks 2026</text><rect x="266.8" y="140" width="56" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="295" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">Team</text><rect x="334.4" y="140" width="66" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="367" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">React</text><rect x="412.4" y="140" width="87" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="456" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">FastAPI</text><rect x="511.2" y="140" width="76" height="30" rx="15" fill="none" stroke="#2A3B57"/><text x="549" y="160" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" letter-spacing="0.5" fill="#93A6C2">Gemini</text>
+  <g opacity="0.95"><g transform="translate(1148 96)" stroke="#5CC8E8" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-56 0 L56 0" stroke="#5B6E8C"/>
+      <circle cx="-48" cy="0" r="6" fill="#5CC8E8"/><circle cx="-16" cy="0" r="6" fill="#5CC8E8"/><circle cx="16" cy="0" r="6"/><circle cx="48" cy="0" r="6"/>
+      <rect x="-30" y="-46" width="60" height="28" rx="6"/><path d="M-20 -36 L14 -36 M-20 -27 L4 -27" stroke="#93A6C2"/>
+      <path d="M-4 -18 L0 -8 L4 -18" /><rect x="-30" y="18" width="60" height="22" rx="6" stroke="#E8B04B"/></g></g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="189" rx="16" fill="none" stroke="#1E2B40"/>
+</svg>
