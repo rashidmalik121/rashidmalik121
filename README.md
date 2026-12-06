@@ -43,13 +43,13 @@ The projects below separate **team results** from **my own contribution**, and t
 
 <img src="assets/projects/helios-header.svg" width="100%" alt="Project 01, space systems and embedded: Helios Shield. SatForge UAE 2026, team of 4, ESP32, bench prototype, not flown.">
 
-A team project for SatForge UAE 2026: a 1U-format sensor payload that measures UV, the magnetic field, motion and temperature and streams them to a live ground dashboard.
+A team project for SatForge UAE 2026: a 1U-format sensor payload. It streams UV level, magnetic-field change and temperature to a live ground dashboard. MPU6050 motion readings are logged locally to microSD and are not sent to the dashboard.
 It is a **bench prototype**. It has not flown and has not been tested in a space environment.
 
 - **Bench-verified:** ESP32 reading a UVM-30A UV sensor, a GY-273 magnetometer, an MPU6050 IMU and a DHT11 over I²C and ADC; logging to microSD as JSONL and CSV; an HTTPS POST to a Vercel endpoint every 2 s, which returns HTTP 200 and echoes the packet sequence number; the live web dashboard; a 3D-printed 3-part 10 cm frame.
 - **Simulated only:** a wired two-board serial link in Tinkercad, an RC sensor filter in Multisim (f<sub>c</sub> ≈ 159 Hz), and a boost converter feeding an LM1117 power model (3.297 V into 33 Ω).
 - **Not yet built:** the LoRa radio link, a working battery and solar power system, a calibrated UV index, and mass and envelope testing.
-- **My role (self-reported):** system architecture, electrical design and hardware integration, the Tinkercad and Multisim models, and the poster. The team's code is in a teammate's repository.
+- **My role:** system architecture, electrical design and hardware integration, the Tinkercad and the Multisim models. The team's code is in a teammate's repository.
 
 [Live dashboard](https://helioshield-iota.vercel.app/) · [Team repository](https://github.com/inshal8717/HeliosShield_by_FalconEye)
 
@@ -88,7 +88,7 @@ A course project (EEN365, team of 3). The team modelled a nonlinear single-tank 
 A team hackathon project (GatewayHacks 2026). CareLoop turns a clinician's discharge document into a structured care timeline and lets the patient ask questions about it.
 The Copilot answers only from the patient's own records and refuses to give medical judgement.
 
-- **My contribution (from the commit history, pushed from my second account [RashidMalik456](https://github.com/RashidMalik456)):** the patient Copilot backend. Deterministic grounding over a closed set of intents picks whitelisted evidence. An LLM synthesis step sees only that evidence. A validation step requires citation IDs and rejects unsafe medical claims. I also wrote 5 test files with 63 tests, and most of the React front end: the timeline, the Copilot page and the accessibility styling.
+- **My contribution (from the commit history, pushed from my second account, RashidMalik456):** the patient Copilot backend. Deterministic grounding over a closed set of intents picks whitelisted evidence. An LLM synthesis step sees only that evidence. A validation step requires citation IDs and rejects unsafe medical claims. I also wrote 5 test files with 63 tests, and most of the React front end: the timeline, the Copilot page and the accessibility styling.
 - **Teammate's contribution:** project scaffolding, the document-extraction pipeline, the documents, check-ins and episodes APIs, the schemas and the product spec.
 
 [Repository](https://github.com/mustufah101-cmyk/CareLoop)
